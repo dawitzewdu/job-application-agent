@@ -1,0 +1,87 @@
+{
+  "PERSONAL_DATA": {
+    "full_name": "Sisay Mengistu",
+    "email": "woldesisay71@gmail.com",
+    "phone": "+1-240-720-5040",
+    "linkedin_url": "",
+    "master_resume_pdf": "./data/Sisay Mengistu.pdf",
+    "marketing_resume_pdf": "./data/Sisay Mengistu Marketing Expert.pdf"
+  },
+  "COMMON_ANSWERS": {
+    "why_interested": "I am passionate about technology and solving complex problems. This role aligns perfectly with my skills and career goals.",
+    "strengths": "My key strengths include problem-solving, attention to detail, and the ability to work effectively in team environments.",
+    "why_company": "I admire this company's innovative approach and commitment to excellence in the industry.",
+    "salary_expectation": "Based on my experience and the market rate for this position, I am targeting a salary in the range of $80,000-$100,000.",
+    "availability": "I am available to start immediately and can work flexible hours as needed.",
+    "years_experience_python": "3+ years of professional Python development experience",
+    "us_work_authorization": "Yes, I am authorized to work in the United States",
+    "willing_to_relocate": "I am open to relocation for the right opportunity",
+    "remote_work_preference": "I prefer hybrid work arrangements but am flexible",
+    "current_salary": "My current salary is in the range of $70,000-$80,000",
+    "notice_period": "I can start immediately or within 2 weeks",
+    "management_experience": "I have led small teams of 3-5 developers on various projects",
+    "certifications": "AWS Certified Developer Associate, Python Institute Certified",
+    "education_level": "Bachelor's Degree in Computer Science",
+    "github_profile": "https://github.com/yourusername",
+    "portfolio_url": "https://yourportfolio.com",
+    "preferred_industries": "Technology, Fintech, Healthcare, E-commerce",
+    "leadership_experience": "Led cross-functional teams and mentored junior developers",
+    "technical_skills": "Python, JavaScript, React, AWS, Docker, PostgreSQL",
+    "soft_skills": "Excellent communication, problem-solving, and teamwork abilities",
+    "career_goals": "Looking to grow into a senior engineering role and technical leadership position"
+  },
+  "JOB_FILTERS": {
+    "keywords": [
+      "software engineer", "python developer", "full stack developer", "web developer",
+      "marketing specialist", "digital marketing", "marketing coordinator", "content marketer",
+      "data analyst", "business analyst", "product manager", "project coordinator"
+    ],
+    "location": "United States",
+    "negative_keywords": [
+      "senior",
+      "principal",
+      "staff",
+      "lead",
+      "manager",
+      "director",
+      "vp",
+      "cto",
+      "intern",
+      "entry level",
+      "junior",
+      "visa sponsorship",
+      "security clearance",
+      "top secret",
+      "clearance required"
+    ],
+    "experience_level": "mid",
+    "remote_only": true,
+    "salary_range": {
+      "min": 50000,
+      "max": 120000
+    },
+    "job_types": [
+      "full-time",
+      "permanent",
+      "remote"
+    ],
+    "exclude_companies": [],
+    "include_companies": [],
+    "date_posted": "last_7_days"
+  },
+  "APPLICATION_SETTINGS": {
+    "auto_apply": false,
+    "daily_limit": 10,
+    "delay_between_applications": 30,
+    "cover_letter_template": "Dear Hiring Manager,\n\nI am excited to apply for the {job_title} position at {company_name}. With my background in {relevant_skills}, I am confident I can contribute to your team.\n\n{why_interested}\n\n{why_company}\n\nThank you for considering my application.\n\nBest regards,\n{full_name}"
+  },
+  "PLATFORM_SETTINGS": {
+    "indeed": {
+      "base_url": "https://www.indeed.com",
+      "search_url": "https://www.indeed.com/jobs",
+      "login_required": true,
+      "username": "your_indeed_username",
+      "password": "your_indeed_password"
+    }
+  }
+}
